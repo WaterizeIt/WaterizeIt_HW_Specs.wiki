@@ -8,6 +8,7 @@
 * T pipe x 7
 * Battery x 1
 * Resistances
+* MicroSD / Micro USB wire
 
  
 
